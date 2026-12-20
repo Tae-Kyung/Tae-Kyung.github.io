@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tae-kyung.github.io/sitemap.xml
